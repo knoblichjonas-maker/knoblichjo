@@ -27,13 +27,15 @@ jobs:
           BOT="$RUNNER_TEMP/stockbot_v1"
           python -m pip install -r "$BOT/requirements.txt"
           python "$BOT/stockbot.py" once
+      - name: Dashboard aktualisieren
+        run: python dashboard.py
       - name: Kontostand speichern
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add paper.sqlite3 paper_output/
           if ! git diff --cached --quiet; then
-            git commit -m 'StockBot: Testkonto aktualisiert'
+            git commit -m 'StockBot: Dashboard aktualisiert'
             git push origin "HEAD:$GITHUB_REF_NAME"
           fi
           cat paper_output/summary.json >> "$GITHUB_STEP_SUMMARY"
