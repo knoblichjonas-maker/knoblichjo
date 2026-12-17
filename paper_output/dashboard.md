@@ -6,7 +6,7 @@
 
 **Gewinn / Verlust:** 0,00 € (0,00 %)
 
-Letzter verarbeiteter Kursstand: **2026-12-16**. Kein Live-Kurs.
+Letzter verarbeiteter Kursstand: **2026-12-17**. Kein Live-Kurs.
 
 | Kennzahl | Wert |
 |---|---:|
