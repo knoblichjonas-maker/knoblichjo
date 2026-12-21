@@ -2,19 +2,19 @@
 
 > **Nur Simulation. Kein Echtgeldhandel.**
 
-## 500,00 €
+## 503,26 €
 
-**Gewinn / Verlust:** 0,00 € (0,00 %)
+**Gewinn / Verlust:** 3,26 € (0,65 %)
 
-Letzter verarbeiteter Kursstand: **2026-12-17**. Kein Live-Kurs.
+Letzter verarbeiteter Kursstand: **2026-12-21**. Kein Live-Kurs.
 
 | Kennzahl | Wert |
 |---|---:|
 | Startkapital | 500,00 € |
-| Guthaben | 500,00 € |
-| Positionswert gesamt | 0,00 € |
-| Offene Positionen | 0 |
-| Orders (Käufe + Verkäufe) | 0 |
+| Guthaben | 300,00 € |
+| Positionswert gesamt | 203,26 € |
+| Offene Positionen | 2 |
+| Orders (Käufe + Verkäufe) | 2 |
 | Max. Kapitalrückgang | 0,00 % |
 | Handelssperre | Nicht aktiv |
 
@@ -30,15 +30,16 @@ Darstellung gespeicherter Tageswerte, keine Prognose.
 |---|---:|---:|
 | SAP | – | Keine Position |
 | Siemens | – | Keine Position |
-| Allianz | – | Keine Position |
-| Deutsche Telekom | – | Keine Position |
+| Allianz | 0,214502 | 463,86 € |
+| Deutsche Telekom | 3,618514 | 27,50 € |
 | BASF | – | Keine Position |
 
 Einzelne aktuelle Positionswerte sind im vorhandenen Bot nicht gespeichert.
 
 ## Letzte Orders
 
-Noch keine simulierten Orders ausgeführt.
+- **2026-12-21 · Allianz · Kauf**: 0,214502 Stück zu 463,86 €; Gebühr 0,50 €. Trend/Momentum-Einstieg.
+- **2026-12-18 · Deutsche Telekom · Kauf**: 3,618514 Stück zu 27,50 €; Gebühr 0,50 €. Trend/Momentum-Einstieg.
 
 [Vollständiger Handelsverlauf](trades.csv) · [Tageswerte](equity.csv) · [Kontodaten](summary.json)
 

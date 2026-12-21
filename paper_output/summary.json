@@ -1,11 +1,11 @@
 {
   "start_eur": 500.0,
-  "equity_eur": 500.0,
-  "cash_eur": 500.0,
-  "return_pct": 0.0,
-  "max_drawdown_pct": 0,
-  "orders": 0,
-  "open_positions": 0,
+  "equity_eur": 503.26,
+  "cash_eur": 300.0,
+  "return_pct": 0.65,
+  "max_drawdown_pct": 0.0,
+  "orders": 2,
+  "open_positions": 2,
   "halted": false,
-  "last": "2026-12-17"
+  "last": "2026-12-21"
 }
