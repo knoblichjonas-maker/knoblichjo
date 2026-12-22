@@ -4,15 +4,15 @@
 <path d="M85 247.00H650" stroke="#344155" stroke-dasharray="4 5"/>
 <text x="76" y="252.00" text-anchor="end">495,00</text>
 <path d="M85 193.25H650" stroke="#344155" stroke-dasharray="4 5"/>
-<text x="76" y="198.25" text-anchor="end">498,31</text>
+<text x="76" y="198.25" text-anchor="end">499,09</text>
 <path d="M85 139.50H650" stroke="#344155" stroke-dasharray="4 5"/>
-<text x="76" y="144.50" text-anchor="end">501,63</text>
+<text x="76" y="144.50" text-anchor="end">503,19</text>
 <path d="M85 85.75H650" stroke="#344155" stroke-dasharray="4 5"/>
-<text x="76" y="90.75" text-anchor="end">504,94</text>
+<text x="76" y="90.75" text-anchor="end">507,28</text>
 <path d="M85 32.00H650" stroke="#344155" stroke-dasharray="4 5"/>
-<text x="76" y="37.00" text-anchor="end">508,26</text>
-<polyline points="85.00,165.91 367.50,147.46 650.00,113.09" fill="none" stroke="#4ade80" stroke-width="3" stroke-linejoin="round"/>
-<circle cx="650.00" cy="113.09" r="5" fill="#4ade80"/>
+<text x="76" y="37.00" text-anchor="end">511,38</text>
+<polyline points="85.00,181.36 273.33,166.43 461.67,138.61 650.00,97.64" fill="none" stroke="#4ade80" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="650.00" cy="97.64" r="5" fill="#4ade80"/>
 <text x="85" y="280">Start</text>
-<text x="650" y="280" text-anchor="end">2026-12-21</text>
+<text x="650" y="280" text-anchor="end">2026-12-22</text>
 </g></svg>
