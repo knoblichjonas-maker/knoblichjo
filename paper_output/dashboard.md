@@ -2,17 +2,17 @@
 
 > **Nur Simulation. Kein Echtgeldhandel.**
 
-## 509,07 €
+## 510,05 €
 
-**Gewinn / Verlust:** 9,07 € (1,81 %)
+**Gewinn / Verlust:** 10,05 € (2,01 %)
 
-Letzter verarbeiteter Kursstand: **2026-12-23**. Kein Live-Kurs.
+Letzter verarbeiteter Kursstand: **2026-12-28**. Kein Live-Kurs.
 
 | Kennzahl | Wert |
 |---|---:|
 | Startkapital | 500,00 € |
 | Guthaben | 300,00 € |
-| Positionswert gesamt | 209,07 € |
+| Positionswert gesamt | 210,05 € |
 | Offene Positionen | 2 |
 | Orders (Käufe + Verkäufe) | 2 |
 | Max. Kapitalrückgang | 0,00 % |
